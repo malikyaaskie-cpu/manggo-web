@@ -26,7 +26,7 @@
 // Ganti nomor ini dengan nomor WhatsApp toko (format internasional, tanpa "+" atau "0" di depan).
 // Contoh: 08123456789 -> 6281234567890
 const STORE_CONFIG = {
-  whatsappNumber: "6281234567890",
+  whatsappNumber: "6285717428246",
   storeName: "Mango Sago"
 };
 
