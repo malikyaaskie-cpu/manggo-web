@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mango Sago — Fresh Mango Sago, Sweet Happiness.</title>
+<meta name="description" content="Dessert mangga creamy dengan sago lembut dan menyegarkan. Pesan langsung via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+    <a href="#home" class="navbar__brand">
+      <span class="navbar__brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34">
+          <circle cx="20" cy="20" r="19" fill="#FFB703"/>
+          <path d="M11 22c0-6 4-11 9-11s9 5 9 11-4 8-9 8-9-2-9-8z" fill="#FFF8E7"/>
+          <circle cx="15.5" cy="20" r="1.6" fill="#7CB342"/>
+          <circle cx="20" cy="17.5" r="1.6" fill="#7CB342"/>
+          <circle cx="24.5" cy="20" r="1.6" fill="#7CB342"/>
+        </svg>
+      </span>
+      <span class="navbar__brand-text">Mango Sago</span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#home" class="navbar__link">Home</a>
+      <a href="#menu" class="navbar__link">Menu</a>
+      <a href="#about" class="navbar__link">Tentang Kami</a>
+      <a href="#footer" class="navbar__link">Kontak</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="cart-toggle" id="cartToggle" aria-label="Buka keranjang">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span class="cart-toggle__badge" id="cartBadge">0</span>
+      </button>
+      <button class="navbar__burger" id="burgerBtn" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="hero__kicker">Dessert mangga segar setiap hari</p>
+      <h1 class="hero__title">Fresh Mango Sago,<br>Sweet Happiness.</h1>
+      <p class="hero__desc">Dessert mangga creamy dengan sago yang lembut dan menyegarkan. Dibuat dari mangga pilihan, disajikan dingin, siap bikin harimu lebih manis.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Lihat Menu</a>
+        <a href="#about" class="btn btn--ghost">Tentang Kami</a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__blob"></div>
+      <svg class="hero__bowl" viewBox="0 0 360 360" width="100%" height="100%">
+        <ellipse cx="180" cy="300" rx="120" ry="14" fill="#3A2A1F" opacity="0.08"/>
+        <path d="M60 170c0-15 12-27 27-27h186c15 0 27 12 27 27 0 66-54 120-120 120S60 236 60 170z" fill="#FFFFFF"/>
+        <path d="M60 170c0-15 12-27 27-27h186c15 0 27 12 27 27" fill="none" stroke="#3A2A1F" stroke-opacity="0.06" stroke-width="2"/>
+        <path d="M75 168c0-40 47-72 105-72s105 32 105 72c0 8-6 14-15 16-40 8-140 8-180 0-9-2-15-8-15-16z" fill="#FFB703"/>
+        <g>
+          <circle cx="130" cy="150" r="16" fill="#FFA000"/>
+          <circle cx="165" cy="138" r="19" fill="#FFC24B"/>
+          <circle cx="205" cy="148" r="15" fill="#FFA000"/>
+          <circle cx="235" cy="160" r="13" fill="#FFC24B"/>
+          <circle cx="150" cy="165" r="8" fill="#FFF8E7"/>
+          <circle cx="190" cy="170" r="8" fill="#FFF8E7"/>
+          <circle cx="220" cy="130" r="8" fill="#FFF8E7"/>
+        </g>
+        <path d="M255 95c10-18 34-22 48-10-6 20-28 30-48 10z" fill="#7CB342"/>
+        <path d="M255 95c10-4 22 0 28 10" fill="none" stroke="#5c8f2e" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div class="hero__chip hero__chip--1">100% Mangga Segar</div>
+      <div class="hero__chip hero__chip--2">Tanpa Pengawet</div>
+    </div>
+  </div>
+
+  <div class="hero__wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none" width="100%" height="90">
+      <path d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,45 L1440,90 L0,90 Z" fill="#FFF8E7"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- ===================== MENU / PRODUK ===================== -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Menu Favorit</h2>
+      <p class="section-desc">Pilih Mango Sago kesukaanmu, tambahkan ke keranjang, lalu pesan langsung lewat WhatsApp.</p>
+    </div>
+
+    <div class="menu__controls">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Cari menu, misal: cheese...">
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button class="chip chip--active" data-filter="all">Semua</button>
+        <button class="chip" data-filter="regular">Regular</button>
+        <button class="chip" data-filter="premium">Premium</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Produk dirender oleh script.js -->
+    </div>
+
+    <p class="product-empty" id="productEmpty" hidden>Menu yang kamu cari tidak ditemukan 🥭</p>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="about" id="about">
+  <div class="container about__inner">
+    <div class="about__visual" aria-hidden="true">
+      <svg viewBox="0 0 300 300" width="100%" height="100%">
+        <circle cx="150" cy="150" r="140" fill="#FFF8E7"/>
+        <ellipse cx="150" cy="165" rx="80" ry="60" fill="#FFB703"/>
+        <ellipse cx="150" cy="150" rx="70" ry="52" fill="#FFC24B"/>
+        <path d="M110 130c10-14 30-20 45-14 12 5 18 16 14 24-14-8-32-10-45-4-8 4-14-2-14-6z" fill="#7CB342"/>
+        <circle cx="120" cy="160" r="10" fill="#FFF8E7"/>
+        <circle cx="150" cy="170" r="10" fill="#FFF8E7"/>
+        <circle cx="180" cy="158" r="10" fill="#FFF8E7"/>
+        <circle cx="165" cy="185" r="10" fill="#FFF8E7"/>
+      </svg>
+    </div>
+    <div class="about__text">
+      <p class="section-kicker">Tentang Mango Sago</p>
+      <h2 class="about__title">Dibuat dari mangga segar,<br>disajikan dengan cinta.</h2>
+      <p class="about__desc">Mango Sago dibuat dari mangga segar pilihan, sago lembut, dan creamy sauce yang dicampur secara pas — menghasilkan dessert yang manis alami dan menyegarkan. Cocok dinikmati kapan saja, sendiri atau bersama orang tersayang.</p>
+      <ul class="about__list">
+        <li>🥭 Mangga segar setiap hari</li>
+        <li>🧊 Disajikan dingin & fresh</li>
+        <li>🤍 Tanpa pengawet buatan</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" id="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <div class="navbar__brand">
+        <span class="navbar__brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="30" height="30">
+            <circle cx="20" cy="20" r="19" fill="#FFB703"/>
+            <path d="M11 22c0-6 4-11 9-11s9 5 9 11-4 8-9 8-9-2-9-8z" fill="#FFF8E7"/>
+          </svg>
+        </span>
+        <span class="navbar__brand-text navbar__brand-text--light">Mango Sago</span>
+      </div>
+      <p class="footer__desc">Dessert mangga creamy dengan sago lembut dan menyegarkan, dibuat dari bahan segar setiap hari.</p>
+    </div>
+
+    <div class="footer__col">
+      <h3 class="footer__heading">Kontak</h3>
+      <p class="footer__line">📱 WhatsApp: <span id="footerWa">0812-3456-7890</span></p>
+      <p class="footer__line">📷 Instagram: @mangosago.id</p>
+      <p class="footer__line">📍 Jl. Manis No. 88, Kota Segar</p>
+    </div>
+
+    <div class="footer__col">
+      <h3 class="footer__heading">Jam Buka</h3>
+      <p class="footer__line">Senin – Minggu</p>
+      <p class="footer__line">10.00 – 21.00 WIB</p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Mango Sago. Dibuat dengan 🥭 untuk pelanggan tersayang.</p>
+  </div>
+</footer>
+
+<!-- ===================== CART DRAWER ===================== -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-drawer__head">
+    <h2>Keranjangmu</h2>
+    <button class="icon-btn" id="closeCart" aria-label="Tutup keranjang">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+  </div>
+
+  <div class="cart-drawer__body" id="cartBody">
+    <!-- Item keranjang / empty state dirender oleh script.js -->
+  </div>
+
+  <div class="cart-drawer__footer" id="cartFooter">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal">Rp0</span>
+    </div>
+    <button class="btn btn--primary btn--full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<!-- ===================== CHECKOUT MODAL ===================== -->
+<div class="modal" id="checkoutModal" aria-hidden="true">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <h2>Checkout</h2>
+      <button class="icon-btn" id="closeCheckout" aria-label="Tutup checkout">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <div class="modal__body">
+      <form id="checkoutForm" novalidate>
+        <div class="field">
+          <label for="custName">Nama Pelanggan</label>
+          <input type="text" id="custName" name="custName" placeholder="Nama kamu" autocomplete="name">
+          <span class="field-error" id="err-custName"></span>
+        </div>
+
+        <div class="field">
+          <label for="custPhone">Nomor WhatsApp</label>
+          <input type="tel" id="custPhone" name="custPhone" placeholder="08xxxxxxxxxx" autocomplete="tel">
+          <span class="field-error" id="err-custPhone"></span>
+        </div>
+
+        <div class="field">
+          <label>Metode Pengambilan</label>
+          <div class="radio-group">
+            <label class="radio-pill">
+              <input type="radio" name="pickupMethod" value="Ambil di tempat" checked>
+              <span>Ambil di tempat</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="pickupMethod" value="Diantar">
+              <span>Diantar</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field" id="addressField">
+          <label for="custAddress">Alamat / Lokasi Pengambilan</label>
+          <textarea id="custAddress" name="custAddress" rows="2" placeholder="Tulis alamat lengkap..."></textarea>
+          <span class="field-error" id="err-custAddress"></span>
+        </div>
+
+        <div class="field">
+          <label for="custNote">Catatan Pesanan (opsional)</label>
+          <textarea id="custNote" name="custNote" rows="2" placeholder="Contoh: kurang manis, tanpa es, dll"></textarea>
+        </div>
+
+        <div class="order-summary" id="orderSummary">
+          <!-- Ringkasan pesanan dirender oleh script.js -->
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full">Pesan via WhatsApp 💬</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== KONFIRMASI MODAL ===================== -->
+<div class="modal" id="confirmModal" aria-hidden="true">
+  <div class="modal__panel modal__panel--small">
+    <div class="modal__head">
+      <h2>Konfirmasi Pesanan</h2>
+      <button class="icon-btn" id="closeConfirm" aria-label="Tutup konfirmasi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="modal__body">
+      <p class="confirm-lead">Pastikan pesananmu sudah benar ya 🥭</p>
+      <div class="order-summary" id="confirmSummary"></div>
+      <div class="confirm-actions">
+        <button class="btn btn--ghost" id="confirmBack">Kembali</button>
+        <button class="btn btn--primary" id="confirmSend">Lanjut ke WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== TOAST ===================== -->
+<div class="toast" id="toast"></div>
+
+<!-- ===================== BACK TO TOP ===================== -->
+<button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+</button>
+
+<!-- ===================== LOADING OVERLAY ===================== -->
+<div class="page-loader" id="pageLoader">
+  <svg viewBox="0 0 40 40" width="48" height="48">
+    <circle cx="20" cy="20" r="19" fill="#FFB703"/>
+    <path d="M11 22c0-6 4-11 9-11s9 5 9 11-4 8-9 8-9-2-9-8z" fill="#FFF8E7"/>
+  </svg>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
